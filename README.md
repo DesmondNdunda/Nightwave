@@ -1,4 +1,4 @@
-﻿# Nightwave for Spotify on Android
+# Nightwave for Spotify on Android
 
 Nightwave adds Android themes and customization patches to Spotify. The project includes the patch source and the Nightwave Cyberpunk theme.
 
